@@ -1,0 +1,167 @@
+{
+  "name": "frontend-themes",
+  "displayName": "Frontend Themes",
+  "description": "A curated collection of VSCode themes, based on colors of frontend frameworks",
+  "version": "1.0.0",
+  "private": true,
+  "publisher": "StraightRight",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/StraightRight/frontend-themes"
+  },
+  "icon": "icon.png",
+  "engines": {
+    "vscode": "^1.125.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "keywords": [
+    "angular",
+    "react",
+    "vue",
+    "svelte",
+    "frontend",
+    "theme",
+    "color-theme",
+    "pastel",
+    "high contrast",
+    "accessibility",
+    "wcag"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "Angular Dark",
+        "uiTheme": "vs-dark",
+        "path": "./themes/angular-dark-color-theme.json"
+      },
+      {
+        "label": "Angular Light",
+        "uiTheme": "vs",
+        "path": "./themes/angular-light-color-theme.json"
+      },
+      {
+        "label": "React Dark",
+        "uiTheme": "vs-dark",
+        "path": "./themes/react-dark-color-theme.json"
+      },
+      {
+        "label": "React Light",
+        "uiTheme": "vs",
+        "path": "./themes/react-light-color-theme.json"
+      },
+      {
+        "label": "Vue Dark",
+        "uiTheme": "vs-dark",
+        "path": "./themes/vue-dark-color-theme.json"
+      },
+      {
+        "label": "Vue Light",
+        "uiTheme": "vs",
+        "path": "./themes/vue-light-color-theme.json"
+      },
+      {
+        "label": "Svelte Dark",
+        "uiTheme": "vs-dark",
+        "path": "./themes/svelte-dark-color-theme.json"
+      },
+      {
+        "label": "Svelte Light",
+        "uiTheme": "vs",
+        "path": "./themes/svelte-light-color-theme.json"
+      },
+      {
+        "label": "Angular Pastel Dark",
+        "uiTheme": "vs-dark",
+        "path": "./themes/angular-pastel-dark-color-theme.json"
+      },
+      {
+        "label": "Angular Pastel Light",
+        "uiTheme": "vs",
+        "path": "./themes/angular-pastel-light-color-theme.json"
+      },
+      {
+        "label": "React Pastel Dark",
+        "uiTheme": "vs-dark",
+        "path": "./themes/react-pastel-dark-color-theme.json"
+      },
+      {
+        "label": "React Pastel Light",
+        "uiTheme": "vs",
+        "path": "./themes/react-pastel-light-color-theme.json"
+      },
+      {
+        "label": "Vue Pastel Dark",
+        "uiTheme": "vs-dark",
+        "path": "./themes/vue-pastel-dark-color-theme.json"
+      },
+      {
+        "label": "Vue Pastel Light",
+        "uiTheme": "vs",
+        "path": "./themes/vue-pastel-light-color-theme.json"
+      },
+      {
+        "label": "Svelte Pastel Dark",
+        "uiTheme": "vs-dark",
+        "path": "./themes/svelte-pastel-dark-color-theme.json"
+      },
+      {
+        "label": "Svelte Pastel Light",
+        "uiTheme": "vs",
+        "path": "./themes/svelte-pastel-light-color-theme.json"
+      },
+      {
+        "label": "Angular High Contrast Dark",
+        "uiTheme": "hc-black",
+        "path": "./themes/angular-high-contrast-dark-color-theme.json"
+      },
+      {
+        "label": "Angular High Contrast Light",
+        "uiTheme": "hc-light",
+        "path": "./themes/angular-high-contrast-light-color-theme.json"
+      },
+      {
+        "label": "React High Contrast Dark",
+        "uiTheme": "hc-black",
+        "path": "./themes/react-high-contrast-dark-color-theme.json"
+      },
+      {
+        "label": "React High Contrast Light",
+        "uiTheme": "hc-light",
+        "path": "./themes/react-high-contrast-light-color-theme.json"
+      },
+      {
+        "label": "Vue High Contrast Dark",
+        "uiTheme": "hc-black",
+        "path": "./themes/vue-high-contrast-dark-color-theme.json"
+      },
+      {
+        "label": "Vue High Contrast Light",
+        "uiTheme": "hc-light",
+        "path": "./themes/vue-high-contrast-light-color-theme.json"
+      },
+      {
+        "label": "Svelte High Contrast Dark",
+        "uiTheme": "hc-black",
+        "path": "./themes/svelte-high-contrast-dark-color-theme.json"
+      },
+      {
+        "label": "Svelte High Contrast Light",
+        "uiTheme": "hc-light",
+        "path": "./themes/svelte-high-contrast-light-color-theme.json"
+      },
+      {
+        "label": "Angular Gradient Dark",
+        "uiTheme": "vs-dark",
+        "path": "./themes/angular-gradient-dark-color-theme.json"
+      },
+      {
+        "label": "Angular Gradient Light",
+        "uiTheme": "vs",
+        "path": "./themes/angular-gradient-light-color-theme.json"
+      }
+    ]
+  }
+}

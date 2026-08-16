@@ -1,0 +1,6 @@
+.vscode/**
+.vscode-test/**
+.gitignore
+.gitattributes
+assets/**
+vsc-extension-quickstart.md

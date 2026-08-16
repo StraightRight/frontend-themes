@@ -1,0 +1,24 @@
+# Change Log
+
+All notable changes to the Frontend Themes extension are documented in this file.
+
+The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
+and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
+
+## [1.0.0] - 2026-08-16
+
+### Added
+
+- Initial release.
+- 26 themes across 4 frameworks (Angular, React, Vue, Svelte), each in light,
+  dark, pastel light/dark and high contrast light/dark, plus Angular Gradient
+  Light/Dark.
+- Syntax palettes keep every pair of token colours distinguishable under normal,
+  protanopic and deuteranopic vision; light themes hold perceptual lightness
+  floors (L\* >= 28, >= 18 for high contrast) so no colour collapses toward black.
+- High contrast variants register as native `hc-light` / `hc-black` and meet
+  WCAG AAA (7:1).
+- Attributes follow the variable colour, avoiding a functions-vs-attributes
+  collision.
+
+[1.0.0]: https://github.com/StraightRight/frontend-themes/releases/tag/v1.0.0
