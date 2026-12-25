@@ -57,7 +57,20 @@
     "extensionButton.prominentHoverBackground": "#2E8CA8",
     "textLink.foreground": "#61DAFB",
     "textLink.activeForeground": "#61DAFB",
-    "gitDecoration.modifiedResourceForeground": "#61DAFB"
+    "gitDecoration.modifiedResourceForeground": "#61DAFB",
+    "scmGraph.historyItemRefColor": "#61DAFB",
+    "scmGraph.historyItemRemoteRefColor": "#90DE0C",
+    "scmGraph.historyItemBaseRefColor": "#C6AE9C",
+    "scmGraph.foreground1": "#488AFC",
+    "scmGraph.foreground2": "#A2FCF0",
+    "scmGraph.foreground3": "#6E9228",
+    "scmGraph.foreground4": "#BA90A8",
+    "scmGraph.foreground5": "#FCF6B4",
+    "scmGraph.historyItemHoverLabelForeground": "#1E1E1E",
+    "scmGraph.historyItemHoverDefaultLabelForeground": "#1E1E1E",
+    "scmGraph.historyItemHoverDefaultLabelBackground": "#868686",
+    "scmGraph.historyItemHoverAdditionsForeground": "#77BC61",
+    "scmGraph.historyItemHoverDeletionsForeground": "#EC7065"
   },
   "tokenColors": [
     {

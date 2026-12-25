@@ -178,7 +178,20 @@
     "terminal.ansiCyan": "#0E5A73",
     "terminal.ansiBrightCyan": "#17607A",
     "terminal.ansiWhite": "#4D4D4D",
-    "terminal.ansiBrightWhite": "#000000"
+    "terminal.ansiBrightWhite": "#000000",
+    "scmGraph.historyItemRefColor": "#992600",
+    "scmGraph.historyItemRemoteRefColor": "#4818FC",
+    "scmGraph.historyItemBaseRefColor": "#422430",
+    "scmGraph.foreground1": "#18606C",
+    "scmGraph.foreground2": "#36604E",
+    "scmGraph.foreground3": "#003C66",
+    "scmGraph.foreground4": "#483624",
+    "scmGraph.foreground5": "#6642A2",
+    "scmGraph.historyItemHoverLabelForeground": "#FFFFFF",
+    "scmGraph.historyItemHoverDefaultLabelForeground": "#FFFFFF",
+    "scmGraph.historyItemHoverDefaultLabelBackground": "#595959",
+    "scmGraph.historyItemHoverAdditionsForeground": "#1E6610",
+    "scmGraph.historyItemHoverDeletionsForeground": "#A2302D"
   },
   "tokenColors": [
     {
