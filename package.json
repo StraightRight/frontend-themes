@@ -2,7 +2,7 @@
   "name": "frontend-themes",
   "displayName": "Frontend Themes",
   "description": "A curated collection of VSCode themes, based on colors of frontend frameworks",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "private": true,
   "publisher": "StraightRight",
   "license": "MIT",
