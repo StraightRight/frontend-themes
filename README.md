@@ -11,9 +11,9 @@
 
 Each theme is built from one framework accent color, which is applied to the
 editor interface and the syntax tokens. The High Contrast themes define the full
-terminal ANSI palette, the other variants set only a few of its colors. If you
-switch from an Angular project to a React one, you can switch your editor colors
-to match.
+terminal ANSI palette, the Angular Gradient themes set a few of its colors, and
+the other variants keep VS Code's defaults. If you switch from an Angular project
+to a React one, you can switch your editor colors to match.
 
 ## Themes
 
