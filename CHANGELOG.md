@@ -11,6 +11,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - Source Control graph colors (`scmGraph.*`) for every theme.
 
+### Fixed
+
+- Built-in TypeScript types (such as `string` and `number`) now use the type color instead of the keyword color.
+
 ## [1.0.0] - 2026-08-16
 
 ### Added
@@ -27,4 +31,5 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Attributes follow the variable colour, avoiding a functions-vs-attributes
   collision.
 
+[Unreleased]: https://github.com/StraightRight/frontend-themes/compare/v1.0.0...HEAD
 [1.0.0]: https://github.com/StraightRight/frontend-themes/releases/tag/v1.0.0

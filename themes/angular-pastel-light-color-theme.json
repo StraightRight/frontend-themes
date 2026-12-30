@@ -133,7 +133,9 @@
         "entity.name.class",
         "entity.name.type",
         "support.class",
-        "entity.other.inherited-class"
+        "entity.other.inherited-class",
+        "support.type.primitive",
+        "support.type.builtin"
       ],
       "settings": {
         "foreground": "#4E7296"
