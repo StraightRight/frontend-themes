@@ -57,7 +57,7 @@
     "extensionButton.prominentHoverBackground": "#69BF98",
     "textLink.foreground": "#95E4C1",
     "textLink.activeForeground": "#95E4C1",
-    "gitDecoration.modifiedResourceForeground": "#95E4C1",
+    "gitDecoration.modifiedResourceForeground": "#E2C08D",
     "scmGraph.historyItemRefColor": "#95E4C1",
     "scmGraph.historyItemRemoteRefColor": "#188DD4",
     "scmGraph.historyItemBaseRefColor": "#72BAAE",

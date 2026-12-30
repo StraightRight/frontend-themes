@@ -99,7 +99,7 @@
     "terminal.ansiRed": "#F11653",
     "textLink.foreground": "#F637E3",
     "textLink.activeForeground": "#F637E3",
-    "gitDecoration.modifiedResourceForeground": "#E90464",
+    "gitDecoration.modifiedResourceForeground": "#E2C08D",
     "peekView.border": "#E90464",
     "notificationLink.foreground": "#F637E3",
     "scmGraph.historyItemRefColor": "#F637E3",

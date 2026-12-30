@@ -159,7 +159,7 @@
     "textLink.foreground": "#FF6B81",
     "textLink.activeForeground": "#FFA8B6",
     "textPreformat.foreground": "#FF6B81",
-    "gitDecoration.modifiedResourceForeground": "#FF6B81",
+    "gitDecoration.modifiedResourceForeground": "#E2C08D",
     "gitDecoration.untrackedResourceForeground": "#E0F0B0",
     "gitDecoration.deletedResourceForeground": "#FF6B81",
     "gitDecoration.ignoredResourceForeground": "#A6A6A6",

@@ -14,6 +14,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Fixed
 
 - Built-in TypeScript types (such as `string` and `number`) now use the type color instead of the keyword color.
+- Files modified in git are shown in amber instead of the accent color.
 
 ## [1.0.0] - 2026-08-16
 
