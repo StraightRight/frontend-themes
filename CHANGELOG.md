@@ -16,6 +16,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Built-in TypeScript types (such as `string` and `number`) now use the type color instead of the keyword color.
 - `new`, `typeof` and `instanceof` use the keyword color.
 - Files modified in git are shown in amber instead of the accent color.
+- Angular Dark accent text uses a lighter red (`#FF2757`) to meet 4.5:1 contrast.
 
 ## [1.0.0] - 2026-08-16
 

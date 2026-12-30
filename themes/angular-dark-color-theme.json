@@ -5,7 +5,7 @@
     "editor.background": "#1e1e1e",
     "editor.foreground": "#d4d4d4",
     "editorLineNumber.foreground": "#5a5a5a",
-    "editorLineNumber.activeForeground": "#DD0031",
+    "editorLineNumber.activeForeground": "#FF2757",
     "editorCursor.foreground": "#DD0031",
     "editor.selectionBackground": "#8B1A2955",
     "editor.selectionHighlightBackground": "#8B1A2933",
@@ -46,7 +46,7 @@
     "list.activeSelectionForeground": "#ffffff",
     "list.inactiveSelectionBackground": "#8B1A2922",
     "list.hoverBackground": "#2a2a2a",
-    "list.highlightForeground": "#DD0031",
+    "list.highlightForeground": "#FF2757",
     "scrollbarSlider.background": "#4a4a4a55",
     "scrollbarSlider.hoverBackground": "#8B1A2966",
     "scrollbarSlider.activeBackground": "#DD003188",
@@ -55,8 +55,8 @@
     "terminal.ansiBlue": "#DD0031",
     "extensionButton.prominentBackground": "#DD0031",
     "extensionButton.prominentHoverBackground": "#8B1A29",
-    "textLink.foreground": "#DD0031",
-    "textLink.activeForeground": "#DD0031",
+    "textLink.foreground": "#FF2757",
+    "textLink.activeForeground": "#FF2757",
     "gitDecoration.modifiedResourceForeground": "#E2C08D",
     "scmGraph.historyItemRefColor": "#FB3546",
     "scmGraph.historyItemRemoteRefColor": "#128AFC",
@@ -117,7 +117,7 @@
         "keyword.operator.instanceof"
       ],
       "settings": {
-        "foreground": "#DD0031"
+        "foreground": "#FF2757"
       }
     },
     {
@@ -161,7 +161,7 @@
         "meta.tag"
       ],
       "settings": {
-        "foreground": "#DD0031"
+        "foreground": "#FF2757"
       }
     },
     {
