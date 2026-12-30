@@ -46,7 +46,7 @@
     "list.activeSelectionForeground": "#1e1e1e",
     "list.inactiveSelectionBackground": "#2E8CA81a",
     "list.hoverBackground": "#eeeeee",
-    "list.highlightForeground": "#2E8CA8",
+    "list.highlightForeground": "#297B94",
     "scrollbarSlider.background": "#64646455",
     "scrollbarSlider.hoverBackground": "#2E8CA844",
     "scrollbarSlider.activeBackground": "#61DAFB66",
@@ -54,8 +54,8 @@
     "panel.border": "#e0e0e0",
     "extensionButton.prominentBackground": "#61DAFB",
     "extensionButton.prominentHoverBackground": "#2E8CA8",
-    "textLink.foreground": "#2E8CA8",
-    "textLink.activeForeground": "#2E8CA8",
+    "textLink.foreground": "#297B94",
+    "textLink.activeForeground": "#297B94",
     "gitDecoration.modifiedResourceForeground": "#895503",
     "scmGraph.historyItemRefColor": "#127C97",
     "scmGraph.historyItemRemoteRefColor": "#458000",
@@ -116,7 +116,7 @@
         "keyword.operator.instanceof"
       ],
       "settings": {
-        "foreground": "#2E8CA8"
+        "foreground": "#297B94"
       }
     },
     {
@@ -160,7 +160,7 @@
         "meta.tag"
       ],
       "settings": {
-        "foreground": "#2E8CA8"
+        "foreground": "#297B94"
       }
     },
     {

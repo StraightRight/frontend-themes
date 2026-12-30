@@ -17,6 +17,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - `new`, `typeof` and `instanceof` use the keyword color.
 - Files modified in git are shown in amber instead of the accent color.
 - Angular Dark accent text uses a lighter red (`#FF2757`) to meet 4.5:1 contrast.
+- React Light accent text uses a darker blue (`#297B94`) to meet 4.5:1 contrast.
 - Classic and Pastel themes use VS Code's default terminal blue instead of the accent color.
 
 ## [1.0.0] - 2026-08-16
